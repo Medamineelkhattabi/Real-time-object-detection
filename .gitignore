@@ -71,6 +71,3 @@ yolo*.pt
 .DS_Store
 Thumbs.db
 desktop.ini
-
-# Editor/agent tooling
-.claude/
